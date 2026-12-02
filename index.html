@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA - Robot Mission Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="logo-box">N</div>
+            <div class="brand-title">
+                <h1>NETRA</h1>
+                <span>ROBOT MISSION CONTROL</span>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Fleet</a>
+            <a href="#">Telemetry</a>
+            <a href="#">Alerts</a>
+        </nav>
+        <div class="nav-right">
+            <div class="system-status">
+                <span class="status-dot"></span> SYSTEM ONLINE
+            </div>
+            <div class="clock" id="clock">--:--:--</div>
+            <button class="dispatch-btn">+ Dispatch Mission</button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Stats Box -->
+        <section class="stats-card">
+            <h3>ROVERS ONLINE</h3>
+            <div class="stat-number">6 / 6</div>
+            <p>Active rover units</p>
+        </section>
+
+        <!-- Fleet Overview Section -->
+        <section class="fleet-overview">
+            <div class="overview-header">
+                <div>
+                    <h2>Fleet Overview</h2>
+                    <p>Monitor all campus rover activities.</p>
+                </div>
+                <div class="live-monitoring">
+                    <span class="status-dot"></span> LIVE MONITORING
+                </div>
+            </div>
+
+            <!-- Fleet Management Table Container -->
+            <div class="management-card">
+                <div class="management-top">
+                    <div>
+                        <h3>Fleet Management</h3>
+                        <p>Campus rover information</p>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Search rover or zone...">
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="fleet-table">
+                        <thead>
+                            <tr>
+                                <th>Rover ID</th>
+                                <th>Zone</th>
+                                <th>Status</th>
+                                <th>Battery</th>
+                                <th>Temperature</th>
+                                <th>Sonar Distance</th>
+                                <th>Speed</th>
+                            </tr>
+                        </thead>
+                        <tbody id="rover-table-body">
+                            <!-- Data rows populated via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
